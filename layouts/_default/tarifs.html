@@ -1,0 +1,202 @@
+{{ define "main" }}
+
+{{/* ===== HERO TARIFS ===== */}}
+<section class="page-hero">
+    <div class="container page-hero-inner">
+        <div class="section-label">Tarifs transparents</div>
+        <h1 class="section-title">Choisissez la formule<br>qui vous correspond</h1>
+        <p class="section-subtitle" style="margin: 0 auto;">Sans engagement. Essai gratuit de 14 jours. Sans carte bancaire.</p>
+    </div>
+</section>
+
+{{/* ===== PRICING CARDS ===== */}}
+<section class="pricing" style="padding-top: 40px;">
+    <div class="container">
+        <div class="pricing-grid">
+            <div class="pricing-card reveal">
+                <div class="pricing-plan">Starter</div>
+                <div class="pricing-name">Presta</div>
+                <div class="pricing-price">29€ <span>/ mois</span></div>
+                <div class="pricing-desc">Pour les prestataires indépendants</div>
+                <ul class="pricing-features">
+                    <li><span class="pf-check">✓</span> 1 entreprise</li>
+                    <li><span class="pf-check">✓</span> Clients &amp; événements illimités</li>
+                    <li><span class="pf-check">✓</span> Devis, factures &amp; contrats</li>
+                    <li><span class="pf-check">✓</span> Signature électronique YouSign</li>
+                    <li><span class="pf-check">✓</span> Paiements Stripe Connect</li>
+                    <li><span class="pf-check">✓</span> Tableau de bord basique</li>
+                    <li><span class="pf-check">✓</span> Support email</li>
+                </ul>
+                <a href="{{ .Site.Params.appURL }}/register" class="btn">Commencer gratuitement</a>
+            </div>
+            <div class="pricing-card featured reveal">
+                <div class="pricing-plan">Pro</div>
+                <div class="pricing-name">Presta+</div>
+                <div class="pricing-price">59€ <span>/ mois</span></div>
+                <div class="pricing-desc">Pour les agences &amp; wedding planners</div>
+                <ul class="pricing-features">
+                    <li><span class="pf-check">✓</span> Multi-entreprises</li>
+                    <li><span class="pf-check">✓</span> Tout Presta inclus</li>
+                    <li><span class="pf-check">✓</span> Gestion sous-prestataires</li>
+                    <li><span class="pf-check">✓</span> Invitation prestataires par code</li>
+                    <li><span class="pf-check">✓</span> Tableau de bord avancé</li>
+                    <li><span class="pf-check">✓</span> API formulaire de contact</li>
+                    <li><span class="pf-check">✓</span> Support prioritaire</li>
+                </ul>
+                <a href="{{ .Site.Params.appURL }}/register" class="btn btn-navy">Commencer gratuitement</a>
+            </div>
+            <div class="pricing-card reveal">
+                <div class="pricing-plan">Premium</div>
+                <div class="pricing-name">Presta+ &amp; Leïa</div>
+                <div class="pricing-price">99€ <span>/ mois</span></div>
+                <div class="pricing-desc">Avec l'assistante IA intégrée</div>
+                <ul class="pricing-features">
+                    <li><span class="pf-check">✓</span> Tout Presta+ inclus</li>
+                    <li><span class="pf-check">✓</span> Chatbot IA Leïa</li>
+                    <li><span class="pf-check">✓</span> Widget intégrable sur votre site</li>
+                    <li><span class="pf-check">✓</span> Qualification leads automatique</li>
+                    <li><span class="pf-check">✓</span> Analytics conversations</li>
+                    <li><span class="pf-check">✓</span> Notifications prospects chauds</li>
+                    <li><span class="pf-check">✓</span> Support dédié</li>
+                </ul>
+                <a href="{{ .Site.Params.appURL }}/register" class="btn btn-accent">Commencer gratuitement</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+{{/* ===== COMPARISON TABLE ===== */}}
+<section class="compare">
+    <div class="container">
+        <div class="compare-header reveal">
+            <div class="section-label">Comparatif détaillé</div>
+            <h2 class="section-title">Toutes les fonctionnalités</h2>
+        </div>
+        <div class="compare-table-wrap reveal">
+            <table class="compare-table">
+                <thead>
+                    <tr>
+                        <th>Fonctionnalité</th>
+                        <th>Presta</th>
+                        <th class="col-featured">Presta+</th>
+                        <th>Presta+ &amp; Leïa</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="compare-section"><td colspan="4">Gestion commerciale</td></tr>
+                    <tr><td>Devis &amp; factures</td><td>✓</td><td class="col-featured">✓</td><td>✓</td></tr>
+                    <tr><td>Numérotation automatique</td><td>✓</td><td class="col-featured">✓</td><td>✓</td></tr>
+                    <tr><td>Gestion TVA</td><td>✓</td><td class="col-featured">✓</td><td>✓</td></tr>
+                    <tr><td>Rappels de paiement</td><td>✓</td><td class="col-featured">✓</td><td>✓</td></tr>
+                    <tr><td>Contrats personnalisés</td><td>✓</td><td class="col-featured">✓</td><td>✓</td></tr>
+
+                    <tr class="compare-section"><td colspan="4">Signature &amp; paiements</td></tr>
+                    <tr><td>Signature électronique YouSign</td><td>✓</td><td class="col-featured">✓</td><td>✓</td></tr>
+                    <tr><td>Paiements Stripe Connect</td><td>✓</td><td class="col-featured">✓</td><td>✓</td></tr>
+                    <tr><td>Paiement acompte / total</td><td>✓</td><td class="col-featured">✓</td><td>✓</td></tr>
+                    <tr><td>Cagnotte événementielle</td><td>✓</td><td class="col-featured">✓</td><td>✓</td></tr>
+
+                    <tr class="compare-section"><td colspan="4">Gestion entreprise</td></tr>
+                    <tr><td>Nombre d'entreprises</td><td>1</td><td class="col-featured">Illimité</td><td>Illimité</td></tr>
+                    <tr><td>Vérification SIRET</td><td>✓</td><td class="col-featured">✓</td><td>✓</td></tr>
+                    <tr><td>Gestion contacts par société</td><td>✓</td><td class="col-featured">✓</td><td>✓</td></tr>
+                    <tr><td>Gestion sous-prestataires</td><td>—</td><td class="col-featured">✓</td><td>✓</td></tr>
+                    <tr><td>Invitation prestataires par code</td><td>—</td><td class="col-featured">✓</td><td>✓</td></tr>
+
+                    <tr class="compare-section"><td colspan="4">Tableau de bord</td></tr>
+                    <tr><td>CA temps réel</td><td>✓</td><td class="col-featured">✓</td><td>✓</td></tr>
+                    <tr><td>Suivi devis / factures</td><td>✓</td><td class="col-featured">✓</td><td>✓</td></tr>
+                    <tr><td>Dashboard avancé multi-sociétés</td><td>—</td><td class="col-featured">✓</td><td>✓</td></tr>
+
+                    <tr class="compare-section"><td colspan="4">Intégrations</td></tr>
+                    <tr><td>API formulaire de contact</td><td>—</td><td class="col-featured">✓</td><td>✓</td></tr>
+                    <tr><td>Widget site web</td><td>—</td><td class="col-featured">—</td><td>✓</td></tr>
+
+                    <tr class="compare-section"><td colspan="4">Intelligence Artificielle — Leïa</td></tr>
+                    <tr><td>Chatbot IA Leïa</td><td>—</td><td class="col-featured">—</td><td>✓</td></tr>
+                    <tr><td>Réponses personnalisées</td><td>—</td><td class="col-featured">—</td><td>✓</td></tr>
+                    <tr><td>Vérification dispos temps réel</td><td>—</td><td class="col-featured">—</td><td>✓</td></tr>
+                    <tr><td>Devis préliminaires dans le chat</td><td>—</td><td class="col-featured">—</td><td>✓</td></tr>
+                    <tr><td>Qualification leads automatique</td><td>—</td><td class="col-featured">—</td><td>✓</td></tr>
+                    <tr><td>Notifications prospect chaud</td><td>—</td><td class="col-featured">—</td><td>✓</td></tr>
+                    <tr><td>Prise de relais humain</td><td>—</td><td class="col-featured">—</td><td>✓</td></tr>
+                    <tr><td>Analytics conversations</td><td>—</td><td class="col-featured">—</td><td>✓</td></tr>
+
+                    <tr class="compare-section"><td colspan="4">Support</td></tr>
+                    <tr><td>Support email</td><td>✓</td><td class="col-featured">✓</td><td>✓</td></tr>
+                    <tr><td>Support prioritaire</td><td>—</td><td class="col-featured">✓</td><td>✓</td></tr>
+                    <tr><td>Support dédié</td><td>—</td><td class="col-featured">—</td><td>✓</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+{{/* ===== MARGE ARRIÈRE ===== */}}
+<section style="padding: 80px 0;">
+    <div class="container">
+        <div class="referral-card reveal">
+            <div class="referral-icon">🤝</div>
+            <div class="referral-content">
+                <h3>Programme Apporteur d'Affaires</h3>
+                <p>Vous êtes prestataire et vos clients s'abonnent à BelEvent grâce à vous ? Gagnez des crédits sur votre propre abonnement. Plus vous recommandez, moins vous payez.</p>
+                <a href="/contact/" class="btn">En savoir plus</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+{{/* ===== FAQ ===== */}}
+<section class="faq">
+    <div class="container">
+        <div class="faq-header reveal">
+            <div class="section-label">Questions fréquentes</div>
+            <h2 class="section-title">Tout ce qu'il faut savoir</h2>
+        </div>
+        <div class="faq-list">
+            <details class="faq-item reveal">
+                <summary>L'essai gratuit est-il vraiment sans engagement ?</summary>
+                <p>Oui. Vous bénéficiez de 14 jours d'essai gratuit sans carte bancaire. À la fin de la période, vous choisissez de continuer ou non. Aucun prélèvement automatique.</p>
+            </details>
+            <details class="faq-item reveal">
+                <summary>Puis-je changer de formule à tout moment ?</summary>
+                <p>Absolument. Vous pouvez passer d'une formule à une autre à tout moment depuis votre espace. Le changement prend effet immédiatement et le tarif est ajusté au prorata.</p>
+            </details>
+            <details class="faq-item reveal">
+                <summary>Y a-t-il des frais sur les paiements Stripe ?</summary>
+                <p>BelEvent ne prélève aucune commission sur vos paiements. Seuls les frais standards Stripe s'appliquent (1.5% + 0.25€ par transaction carte en Europe).</p>
+            </details>
+            <details class="faq-item reveal">
+                <summary>Mes données sont-elles sécurisées ?</summary>
+                <p>Vos données sont chiffrées, hébergées en France et conformes au RGPD. Nous utilisons une authentification JWT RS256, des audits OWASP réguliers et une protection anti-injection spécifique pour l'IA.</p>
+            </details>
+            <details class="faq-item reveal">
+                <summary>Comment fonctionne Leïa ?</summary>
+                <p>Leïa est un chatbot IA que vous intégrez sur votre site web via un simple widget. Elle répond à vos prospects 24h/24, vérifie vos disponibilités en temps réel et vous notifie quand un prospect est qualifié. <a href="/leia/">En savoir plus →</a></p>
+            </details>
+            <details class="faq-item reveal">
+                <summary>Qu'est-ce que le programme Apporteur d'Affaires ?</summary>
+                <p>Quand un de vos clients s'abonne à BelEvent grâce à votre recommandation, vous cumulez des crédits qui réduisent votre propre abonnement. C'est un système de marge arrière : plus vous recommandez, moins vous payez.</p>
+            </details>
+            <details class="faq-item reveal">
+                <summary>Combien de signatures électroniques sont incluses ?</summary>
+                <p>La signature électronique via YouSign est incluse dans toutes les formules. Le nombre de signatures dépend de votre volume de contrats — contactez-nous pour les détails.</p>
+            </details>
+        </div>
+    </div>
+</section>
+
+{{/* ===== CTA ===== */}}
+<section class="cta">
+    <div class="container cta-content">
+        <div class="section-label">Prêt à simplifier vos événements ?</div>
+        <h2 class="section-title">Lancez-vous gratuitement</h2>
+        <p class="section-subtitle">14 jours d'essai. Sans carte bancaire. Configuration en moins de 10 minutes.</p>
+        <div class="cta-actions">
+            <a href="{{ .Site.Params.appURL }}/register" class="btn btn-navy btn-lg">Créer mon compte gratuitement</a>
+            <a href="/contact/" class="btn btn-lg">Demander une démo</a>
+        </div>
+    </div>
+</section>
+
+{{ end }}

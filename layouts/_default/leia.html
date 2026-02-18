@@ -1,0 +1,147 @@
+{{ define "main" }}
+
+{{/* ===== HERO LEIA ===== */}}
+<section class="leia leia-hero">
+    <div class="container">
+        <div class="leia-hero-inner">
+            <div class="leia-hero-content reveal">
+                <div class="section-label" style="color: var(--bel-accent-light);">Intelligence Artificielle</div>
+                <h1 class="section-title" style="color: white; font-size: clamp(2.5rem, 5vw, 3.5rem);">Rencontrez Leïa,<br>votre assistante IA événementielle</h1>
+                <p style="color: rgba(255,255,255,0.85); font-size: 1.15rem; line-height: 1.8; max-width: 600px; margin-bottom: 36px;">Leïa est un chatbot IA que vous intégrez sur votre site web en quelques minutes. Elle accueille vos prospects 24h/24, répond à leurs questions, vérifie vos disponibilités et qualifie vos leads — automatiquement.</p>
+                <div class="hero-actions">
+                    <a href="{{ .Site.Params.appURL }}/register" class="btn btn-lg leia-btn-primary">Essayer Leïa gratuitement</a>
+                    <a href="/tarifs/" class="btn btn-lg leia-btn-secondary">Voir les tarifs</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{{/* ===== DEMO CHAT ===== */}}
+<section style="padding: 100px 0;">
+    <div class="container">
+        <div class="leia-demo-grid">
+            <div class="leia-demo-text reveal">
+                <div class="section-label">Cas d'usage réel</div>
+                <h2 class="section-title">Le Château de Laubardemont utilise Leïa</h2>
+                <p style="color: var(--bel-text-muted); line-height: 1.8; margin-bottom: 24px;">Leïa connaît le lieu, ses prestations, ses tarifs et ses disponibilités. Elle accueille chaque visiteur avec un message personnalisé et guide la conversation jusqu'à la prise de contact.</p>
+                <p style="color: var(--bel-text-muted); line-height: 1.8;">Le commercial est notifié en temps réel quand un prospect est qualifié — et peut prendre le relais à tout moment dans la conversation.</p>
+            </div>
+            <div class="leia-chat reveal">
+                <div class="leia-chat-header">
+                    <div class="leia-chat-avatar">L</div>
+                    <div><div class="leia-chat-name">Leïa</div><div class="leia-chat-status">● En ligne</div></div>
+                </div>
+                <div class="leia-chat-messages">
+                    <div class="chat-msg bot">Bonjour ! 👋 Je suis Leïa, l'assistante du Château de Laubardemont. Comment puis-je vous aider ?</div>
+                    <div class="chat-msg user">Bonjour ! Nous organisons un mariage pour environ 80 personnes en juin 2026. Est-ce que le château est disponible ?</div>
+                    <div class="chat-msg bot">Excellente nouvelle ! 🎉 Laissez-moi vérifier les disponibilités pour juin 2026... Plusieurs dates sont encore libres. Souhaitez-vous que je vous envoie les tarifs pour une privatisation complète ?</div>
+                    <div class="chat-msg user">Oui s'il vous plaît ! Et est-ce que vous proposez un service traiteur ?</div>
+                    <div class="chat-msg bot">Nous travaillons avec plusieurs traiteurs partenaires. Je peux vous préparer un devis préliminaire incluant la privatisation du château et les options traiteur. Puis-je avoir votre email pour vous l'envoyer ? 📧</div>
+                </div>
+                <div class="chat-input"><input type="text" placeholder="Écrivez votre message..." disabled><button aria-label="Envoyer">→</button></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{{/* ===== FEATURES LEIA ===== */}}
+<section class="features">
+    <div class="container">
+        <div class="features-header reveal">
+            <div class="section-label">Fonctionnalités Leïa</div>
+            <h2 class="section-title">Tout ce que Leïa fait pour vous</h2>
+            <p class="section-subtitle">Chaque interaction avec un prospect devient une opportunité qualifiée.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card reveal">
+                <span class="feature-icon">💬</span>
+                <h4>Réponses personnalisées</h4>
+                <p>Leïa est configurée avec vos informations : lieu, prestations, tarifs, conditions. Chaque réponse reflète votre offre.</p>
+            </div>
+            <div class="feature-card reveal">
+                <span class="feature-icon">📅</span>
+                <h4>Disponibilités temps réel</h4>
+                <p>Leïa consulte directement votre calendrier BelEvent pour confirmer ou proposer des dates alternatives.</p>
+            </div>
+            <div class="feature-card reveal">
+                <span class="feature-icon">📝</span>
+                <h4>Devis préliminaires</h4>
+                <p>Leïa génère un devis estimatif directement dans la conversation, avant même l'intervention du commercial.</p>
+            </div>
+            <div class="feature-card reveal">
+                <span class="feature-icon">🎯</span>
+                <h4>Qualification automatique</h4>
+                <p>Chaque prospect reçoit un score basé sur ses réponses : budget, date, nombre d'invités, niveau d'intérêt.</p>
+            </div>
+            <div class="feature-card reveal">
+                <span class="feature-icon">🔔</span>
+                <h4>Notifications instantanées</h4>
+                <p>Dès qu'un prospect est qualifié "chaud", votre commercial reçoit une notification avec le résumé de la conversation.</p>
+            </div>
+            <div class="feature-card reveal">
+                <span class="feature-icon">🤝</span>
+                <h4>Relais humain</h4>
+                <p>Le commercial peut intervenir à tout moment dans la conversation. Leïa passe la main en douceur.</p>
+            </div>
+            <div class="feature-card reveal">
+                <span class="feature-icon">📊</span>
+                <h4>Analytics conversations</h4>
+                <p>Nombre de conversations, taux de qualification, questions fréquentes. Améliorez votre offre avec des données réelles.</p>
+            </div>
+            <div class="feature-card reveal">
+                <span class="feature-icon">🔌</span>
+                <h4>Widget injectable</h4>
+                <p>Un simple copier-coller de code sur votre site Hugo, WordPress ou tout autre site web. Installation en 2 minutes.</p>
+            </div>
+            <div class="feature-card reveal">
+                <span class="feature-icon">🛡️</span>
+                <h4>Sécurité IA</h4>
+                <p>Protection anti-prompt injection, filtrage des réponses, audit OWASP Top 10 LLM. Vos données et celles de vos clients sont protégées.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+{{/* ===== HOW LEIA WORKS ===== */}}
+<section class="how">
+    <div class="container">
+        <div class="how-header reveal">
+            <div class="section-label">Mise en place</div>
+            <h2 class="section-title">Leïa en 3 étapes</h2>
+            <p class="section-subtitle">De l'activation à votre premier lead qualifié.</p>
+        </div>
+        <div class="how-steps">
+            <div class="how-step reveal">
+                <div class="how-step-number">1</div>
+                <h4>Configurez votre profil</h4>
+                <p>Renseignez votre lieu, vos prestations, vos tarifs et vos disponibilités dans BelEvent.</p>
+            </div>
+            <div class="how-step reveal">
+                <div class="how-step-number">2</div>
+                <h4>Intégrez le widget</h4>
+                <p>Copiez le code du widget et collez-le sur votre site. Compatible Hugo, WordPress, Wix, Squarespace…</p>
+            </div>
+            <div class="how-step reveal">
+                <div class="how-step-number">3</div>
+                <h4>Recevez des leads</h4>
+                <p>Leïa accueille vos visiteurs, qualifie les prospects et vous notifie. Vous n'avez plus qu'à conclure.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+{{/* ===== CTA ===== */}}
+<section class="cta">
+    <div class="container cta-content">
+        <div class="section-label">Prêt à transformer vos visiteurs en clients ?</div>
+        <h2 class="section-title">Activez Leïa<br>sur votre site</h2>
+        <p class="section-subtitle">Incluse dans la formule Presta+ &amp; Leïa à 99€/mois. Essai gratuit 14 jours.</p>
+        <div class="cta-actions">
+            <a href="{{ .Site.Params.appURL }}/register" class="btn btn-navy btn-lg">Essayer Leïa gratuitement</a>
+            <a href="/contact/" class="btn btn-lg">Demander une démo</a>
+        </div>
+    </div>
+</section>
+
+{{ end }}

@@ -1,0 +1,110 @@
+baseURL = "https://belevent.io/"
+languageCode = "fr"
+title = "BelEvent — Simpler Events"
+
+[params]
+  description = "BelEvent simplifie la gestion événementielle pour les prestataires et leurs clients. Devis, factures, contrats, paiements et signature électronique en une seule plateforme."
+  tagline = "Simpler Events"
+  appURL = "https://app.belevent.io"
+  ogImage = "/images/og-image.png"
+
+[params.contact]
+  email = "contact@belevent.io"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[build]
+  [build.buildStats]
+    enable = true
+
+# ============================================
+# MENUS
+# ============================================
+
+[[menus.main]]
+  name = "Fonctionnalités"
+  pageRef = "/#fonctionnalites"
+  weight = 10
+
+[[menus.main]]
+  name = "Leïa IA"
+  url = "/leia/"
+  weight = 20
+
+[[menus.main]]
+  name = "Tarifs"
+  url = "/tarifs/"
+  weight = 30
+
+[[menus.main]]
+  name = "Contact"
+  url = "/contact/"
+  weight = 40
+
+[[menus.footer_produit]]
+  name = "Fonctionnalités"
+  pageRef = "/#fonctionnalites"
+  weight = 10
+
+[[menus.footer_produit]]
+  name = "Tarifs"
+  url = "/tarifs/"
+  weight = 20
+
+[[menus.footer_produit]]
+  name = "Leïa IA"
+  url = "/leia/"
+  weight = 30
+
+[[menus.footer_produit]]
+  name = "API"
+  url = "#"
+  weight = 40
+
+[[menus.footer_ressources]]
+  name = "Centre d'aide"
+  url = "#"
+  weight = 10
+
+[[menus.footer_ressources]]
+  name = "Blog"
+  url = "#"
+  weight = 20
+
+[[menus.footer_ressources]]
+  name = "Documentation API"
+  url = "#"
+  weight = 30
+
+[[menus.footer_ressources]]
+  name = "Changelog"
+  url = "#"
+  weight = 40
+
+[[menus.footer_entreprise]]
+  name = "À propos"
+  url = "#"
+  weight = 10
+
+[[menus.footer_entreprise]]
+  name = "Contact"
+  url = "/contact/"
+  weight = 20
+
+[[menus.footer_legal]]
+  name = "Mentions légales"
+  url = "/mentions-legales/"
+  weight = 10
+
+[[menus.footer_legal]]
+  name = "Politique de confidentialité"
+  url = "/politique-confidentialite/"
+  weight = 20
+
+[[menus.footer_legal]]
+  name = "CGU"
+  url = "/cgu/"
+  weight = 30

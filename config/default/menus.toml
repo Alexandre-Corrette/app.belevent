@@ -1,0 +1,79 @@
+[[main]]
+  name = "Fonctionnalités"
+  pageRef = "/#fonctionnalites"
+  weight = 10
+
+[[main]]
+  name = "Leïa IA"
+  pageRef = "/#leia"
+  weight = 20
+
+[[main]]
+  name = "Tarifs"
+  pageRef = "/#tarifs"
+  weight = 30
+
+[[footer_produit]]
+  name = "Fonctionnalités"
+  pageRef = "/#fonctionnalites"
+  weight = 10
+
+[[footer_produit]]
+  name = "Tarifs"
+  pageRef = "/#tarifs"
+  weight = 20
+
+[[footer_produit]]
+  name = "Leïa IA"
+  pageRef = "/#leia"
+  weight = 30
+
+[[footer_produit]]
+  name = "API"
+  url = "#"
+  weight = 40
+
+[[footer_ressources]]
+  name = "Centre d'aide"
+  url = "#"
+  weight = 10
+
+[[footer_ressources]]
+  name = "Blog"
+  url = "#"
+  weight = 20
+
+[[footer_ressources]]
+  name = "Documentation API"
+  url = "#"
+  weight = 30
+
+[[footer_ressources]]
+  name = "Changelog"
+  url = "#"
+  weight = 40
+
+[[footer_entreprise]]
+  name = "À propos"
+  url = "#"
+  weight = 10
+
+[[footer_entreprise]]
+  name = "Contact"
+  url = "/contact/"
+  weight = 20
+
+[[footer_legal]]
+  name = "Mentions légales"
+  url = "/mentions-legales/"
+  weight = 10
+
+[[footer_legal]]
+  name = "Politique de confidentialité"
+  url = "/politique-confidentialite/"
+  weight = 20
+
+[[footer_legal]]
+  name = "CGU"
+  url = "/cgu/"
+  weight = 30

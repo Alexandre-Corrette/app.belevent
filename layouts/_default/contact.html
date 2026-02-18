@@ -1,0 +1,103 @@
+{{ define "main" }}
+
+{{/* ===== HERO CONTACT ===== */}}
+<section class="page-hero">
+    <div class="container page-hero-inner">
+        <div class="section-label">Contact</div>
+        <h1 class="section-title">Parlons de votre projet</h1>
+        <p class="section-subtitle" style="margin: 0 auto;">Une question, une demande de démo ou un partenariat ? Notre équipe vous répond sous 24h.</p>
+    </div>
+</section>
+
+{{/* ===== CONTACT FORM ===== */}}
+<section class="contact-section">
+    <div class="container">
+        <div class="contact-grid">
+            <div class="contact-form-wrap reveal">
+                <form class="contact-form" action="#" method="POST" id="contactForm">
+                    {{/* Honeypot anti-spam */}}
+                    <div style="position: absolute; left: -9999px;" aria-hidden="true">
+                        <label for="website">Ne pas remplir</label>
+                        <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">Prénom <span class="required">*</span></label>
+                            <input type="text" id="firstName" name="firstName" required autocomplete="given-name">
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Nom <span class="required">*</span></label>
+                            <input type="text" id="lastName" name="lastName" required autocomplete="family-name">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email professionnel <span class="required">*</span></label>
+                        <input type="email" id="email" name="email" required autocomplete="email">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Téléphone</label>
+                            <input type="tel" id="phone" name="phone" autocomplete="tel">
+                        </div>
+                        <div class="form-group">
+                            <label for="company">Entreprise</label>
+                            <input type="text" id="company" name="company" autocomplete="organization">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Sujet <span class="required">*</span></label>
+                        <select id="subject" name="subject" required>
+                            <option value="" disabled selected>Choisir un sujet</option>
+                            <option value="demo">Demande de démo</option>
+                            <option value="question">Question sur BelEvent</option>
+                            <option value="leia">Question sur Leïa IA</option>
+                            <option value="partenariat">Partenariat</option>
+                            <option value="support">Support technique</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message <span class="required">*</span></label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Décrivez votre projet ou votre question..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-navy btn-lg" style="width: 100%; justify-content: center;">Envoyer le message</button>
+                    <p class="form-note">En soumettant ce formulaire, vous acceptez notre <a href="/politique-confidentialite/">politique de confidentialité</a>.</p>
+                </form>
+            </div>
+
+            <div class="contact-info reveal">
+                <div class="contact-info-card">
+                    <div class="contact-info-icon">📧</div>
+                    <h3>Email</h3>
+                    <p><a href="mailto:{{ .Site.Params.contact.email }}">{{ .Site.Params.contact.email }}</a></p>
+                </div>
+
+                <div class="contact-info-card">
+                    <div class="contact-info-icon">⏱️</div>
+                    <h3>Temps de réponse</h3>
+                    <p>Sous 24h ouvrées</p>
+                </div>
+
+                <div class="contact-info-card">
+                    <div class="contact-info-icon">🎯</div>
+                    <h3>Démo personnalisée</h3>
+                    <p>Nous vous montrons BelEvent en action avec vos cas d'usage réels.</p>
+                </div>
+
+                <div class="contact-info-card">
+                    <div class="contact-info-icon">🛡️</div>
+                    <h3>Vos données</h3>
+                    <p>RGPD compliant. Hébergement France. Aucune revente de données.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{{ end }}
