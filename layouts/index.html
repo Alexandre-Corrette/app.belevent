@@ -1,0 +1,244 @@
+{{ define "main" }}
+
+{{/* ===== HERO ===== */}}
+<section class="hero" id="hero">
+    <div class="container hero-inner">
+        <div class="hero-content">
+            <div class="hero-badge"><span class="dot"></span> Plateforme SaaS événementielle</div>
+            <h1>L'événementiel<br><em>simplifié</em> pour tous</h1>
+            <p class="hero-desc">BelEvent connecte prestataires et clients autour de chaque événement. Devis, factures, contrats, paiements et signature électronique — tout en un seul endroit.</p>
+            <div class="hero-actions">
+                <a href="{{ .Site.Params.appURL }}/register" class="btn btn-navy btn-lg">Essai gratuit 14 jours</a>
+                <a href="#leia" class="btn btn-lg">Voir la démo</a>
+            </div>
+            <div class="hero-trust">
+                <div class="hero-trust-avatars">
+                    <div class="avatar" style="background: var(--bel-navy)">KL</div>
+                    <div class="avatar" style="background: var(--bel-accent-warm)">SD</div>
+                    <div class="avatar" style="background: var(--bel-primary)">MP</div>
+                    <div class="avatar" style="background: var(--bel-primary-light)">JB</div>
+                </div>
+                <div class="hero-trust-text"><strong>+200 prestataires</strong> nous font confiance</div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-card">
+                <div class="hero-card-header">
+                    <div class="hero-card-title">Mariage au Château — 22/06</div>
+                    <div class="hero-card-badge">✓ En cours</div>
+                </div>
+                <div class="hero-card-row"><span class="hero-card-label">Budget total</span><span class="hero-card-value accent">28 500 €</span></div>
+                <div class="hero-card-row"><span class="hero-card-label">Devis signés</span><span class="hero-card-value primary">4 / 6</span></div>
+                <div class="hero-card-row"><span class="hero-card-label">Factures réglées</span><span class="hero-card-value success">12 400 €</span></div>
+                <div class="hero-card-row"><span class="hero-card-label">Prochaine échéance</span><span class="hero-card-value">15 mars 2026</span></div>
+            </div>
+            <div class="hero-float-1">📄 Devis signé !</div>
+            <div class="hero-float-2"><span class="check">✓</span> Paiement confirmé</div>
+        </div>
+    </div>
+</section>
+
+{{/* ===== TRUST BAR ===== */}}
+<section class="trust-bar">
+    <div class="container trust-bar-inner">
+        <div class="trust-item"><div class="trust-icon">🔒</div><span>Paiements sécurisés Stripe</span></div>
+        <div class="trust-item"><div class="trust-icon">✍️</div><span>E-signature YouSign</span></div>
+        <div class="trust-item"><div class="trust-icon">🏢</div><span>Vérification SIRET</span></div>
+        <div class="trust-item"><div class="trust-icon">🇪🇺</div><span>RGPD &amp; données en France</span></div>
+    </div>
+</section>
+
+{{/* ===== AUDIENCE: 2 Espaces ===== */}}
+<section class="audience" id="fonctionnalites">
+    <div class="container">
+        <div class="audience-header reveal">
+            <div class="section-label">Deux espaces, une plateforme</div>
+            <h2 class="section-title">Conçu pour les prestataires<br>et leurs clients</h2>
+            <p class="section-subtitle">Chaque acteur dispose de son espace dédié, connecté en temps réel pour une collaboration fluide.</p>
+        </div>
+        <div class="audience-grid">
+            <div class="audience-card reveal">
+                <div class="audience-icon teal">🏢</div>
+                <h3>Espace Prestataire</h3>
+                <p>Gérez votre activité événementielle de A à Z. Multi-entreprises, multi-événements, tout centralisé.</p>
+                <ul class="audience-features">
+                    <li><span class="feat-check">✓</span> Gestion clients, événements et documents</li>
+                    <li><span class="feat-check">✓</span> Création et envoi de devis &amp; factures</li>
+                    <li><span class="feat-check">✓</span> Signature électronique des contrats</li>
+                    <li><span class="feat-check">✓</span> Suivi du chiffre d'affaires en temps réel</li>
+                    <li><span class="feat-check">✓</span> Multi-sociétés sur un même compte</li>
+                    <li><span class="feat-check">✓</span> Option PRESTA+ pour wedding planners</li>
+                </ul>
+            </div>
+            <div class="audience-card card-accent reveal">
+                <div class="audience-icon gold">👤</div>
+                <h3>Espace Client</h3>
+                <p>Vos clients suivent leur événement en toute autonomie, depuis l'invitation jusqu'au jour J.</p>
+                <ul class="audience-features">
+                    <li><span class="feat-check">✓</span> Suivi budget global et par prestataire</li>
+                    <li><span class="feat-check">✓</span> Réception et signature de devis en ligne</li>
+                    <li><span class="feat-check">✓</span> Paiement sécurisé des factures</li>
+                    <li><span class="feat-check">✓</span> Gestion de la cagnotte événementielle</li>
+                    <li><span class="feat-check">✓</span> Vue centralisée de tous les prestataires</li>
+                    <li><span class="feat-check">✓</span> Documents et contrats toujours accessibles</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+{{/* ===== FEATURES GRID ===== */}}
+<section class="features">
+    <div class="container">
+        <div class="features-header reveal">
+            <div class="section-label">Tout-en-un</div>
+            <h2 class="section-title">Des outils pensés pour l'événementiel</h2>
+            <p class="section-subtitle">Chaque fonctionnalité a été conçue avec des professionnels du secteur.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card reveal"><span class="feature-icon">📋</span><h4>Devis &amp; Factures</h4><p>Créez, envoyez et suivez vos documents commerciaux. Numérotation automatique, TVA, rappels de paiement.</p></div>
+            <div class="feature-card reveal"><span class="feature-icon">✍️</span><h4>Signature Électronique</h4><p>Contrats signés en ligne via YouSign. Valeur juridique, traçabilité complète, processus simplifié.</p></div>
+            <div class="feature-card reveal"><span class="feature-icon">💳</span><h4>Paiements Intégrés</h4><p>Encaissez par carte ou virement via Stripe Connect. Suivi automatique et rapprochement comptable.</p></div>
+            <div class="feature-card reveal"><span class="feature-icon">📊</span><h4>Tableau de Bord</h4><p>Chiffre d'affaires, devis en attente, factures impayées. Toute votre activité en un coup d'œil.</p></div>
+            <div class="feature-card reveal"><span class="feature-icon">🎯</span><h4>Cagnotte Événement</h4><p>Vos clients peuvent créer une cagnotte pour leur événement et centraliser les participations.</p></div>
+            <div class="feature-card reveal"><span class="feature-icon">🔗</span><h4>API &amp; Intégrations</h4><p>Connectez BelEvent à votre site web. Recevez les demandes de devis directement dans votre espace.</p></div>
+        </div>
+    </div>
+</section>
+
+{{/* ===== HOW IT WORKS ===== */}}
+<section class="how">
+    <div class="container">
+        <div class="how-header reveal">
+            <div class="section-label">Comment ça marche</div>
+            <h2 class="section-title">En route en 3 étapes</h2>
+            <p class="section-subtitle">De l'inscription à votre premier devis envoyé, comptez moins de 10 minutes.</p>
+        </div>
+        <div class="how-steps">
+            <div class="how-step reveal"><div class="how-step-number">1</div><h4>Créez votre compte</h4><p>Inscrivez-vous, renseignez votre SIRET et nous vérifions automatiquement votre entreprise.</p></div>
+            <div class="how-step reveal"><div class="how-step-number">2</div><h4>Configurez Stripe</h4><p>Connectez votre compte Stripe en quelques clics pour recevoir vos paiements directement.</p></div>
+            <div class="how-step reveal"><div class="how-step-number">3</div><h4>Gérez vos événements</h4><p>Ajoutez vos clients, créez vos documents et laissez BelEvent gérer le reste.</p></div>
+        </div>
+    </div>
+</section>
+
+{{/* ===== LEIA IA ===== */}}
+<section class="leia" id="leia">
+    <div class="container leia-inner">
+        <div class="leia-content reveal">
+            <div class="section-label">Intelligence Artificielle</div>
+            <h2 class="section-title">Rencontrez Leïa,<br>votre assistante IA</h2>
+            <p>Leïa est un chatbot IA intégrable sur votre site web. Elle répond aux questions de vos prospects 24h/24, vérifie les disponibilités en temps réel et qualifie automatiquement vos leads.</p>
+            <ul class="leia-features">
+                <li><span class="lf-icon">💬</span> Réponses personnalisées selon votre lieu et vos services</li>
+                <li><span class="lf-icon">📅</span> Vérification des disponibilités en temps réel</li>
+                <li><span class="lf-icon">📝</span> Génération de devis préliminaires dans le chat</li>
+                <li><span class="lf-icon">🔔</span> Notification instantanée quand un prospect est chaud</li>
+            </ul>
+            <a href="/leia/" class="btn leia-btn-secondary">Découvrir Leïa →</a>
+        </div>
+        <div class="leia-chat reveal">
+            <div class="leia-chat-header">
+                <div class="leia-chat-avatar">L</div>
+                <div><div class="leia-chat-name">Leïa</div><div class="leia-chat-status">● En ligne</div></div>
+            </div>
+            <div class="leia-chat-messages">
+                <div class="chat-msg bot">Bonjour ! 👋 Je suis Leïa, l'assistante du Château de Laubardemont. Comment puis-je vous aider ?</div>
+                <div class="chat-msg user">Bonjour ! Nous organisons un mariage pour environ 80 personnes en juin 2026. Est-ce que le château est disponible ?</div>
+                <div class="chat-msg bot">Excellente nouvelle ! 🎉 Laissez-moi vérifier les disponibilités pour juin 2026... Plusieurs dates sont encore libres. Souhaitez-vous que je vous envoie les tarifs pour une privatisation complète ?</div>
+            </div>
+            <div class="chat-input"><input type="text" placeholder="Écrivez votre message..." disabled><button aria-label="Envoyer">→</button></div>
+        </div>
+    </div>
+</section>
+
+{{/* ===== PRICING ===== */}}
+<section class="pricing" id="tarifs">
+    <div class="container">
+        <div class="pricing-header reveal">
+            <div class="section-label">Tarifs transparents</div>
+            <h2 class="section-title">Choisissez votre formule</h2>
+            <p class="section-subtitle">Sans engagement. Évoluez vers un plan supérieur à tout moment.</p>
+        </div>
+        <div class="pricing-grid">
+            <div class="pricing-card reveal">
+                <div class="pricing-plan">Starter</div>
+                <div class="pricing-name">Presta</div>
+                <div class="pricing-price">29€ <span>/ mois</span></div>
+                <div class="pricing-desc">Pour les prestataires indépendants</div>
+                <ul class="pricing-features">
+                    <li><span class="pf-check">✓</span> 1 entreprise</li>
+                    <li><span class="pf-check">✓</span> Clients &amp; événements illimités</li>
+                    <li><span class="pf-check">✓</span> Devis, factures &amp; contrats</li>
+                    <li><span class="pf-check">✓</span> Signature électronique</li>
+                    <li><span class="pf-check">✓</span> Paiements Stripe</li>
+                </ul>
+                <a href="{{ .Site.Params.appURL }}/register" class="btn">Commencer</a>
+            </div>
+            <div class="pricing-card featured reveal">
+                <div class="pricing-plan">Pro</div>
+                <div class="pricing-name">Presta+</div>
+                <div class="pricing-price">59€ <span>/ mois</span></div>
+                <div class="pricing-desc">Pour les agences &amp; wedding planners</div>
+                <ul class="pricing-features">
+                    <li><span class="pf-check">✓</span> Multi-entreprises</li>
+                    <li><span class="pf-check">✓</span> Tout Presta inclus</li>
+                    <li><span class="pf-check">✓</span> Gestion sous-prestataires</li>
+                    <li><span class="pf-check">✓</span> Tableau de bord avancé</li>
+                    <li><span class="pf-check">✓</span> API formulaire de contact</li>
+                    <li><span class="pf-check">✓</span> Support prioritaire</li>
+                </ul>
+                <a href="{{ .Site.Params.appURL }}/register" class="btn btn-navy">Commencer</a>
+            </div>
+            <div class="pricing-card reveal">
+                <div class="pricing-plan">Premium</div>
+                <div class="pricing-name">Presta+ &amp; Leïa</div>
+                <div class="pricing-price">99€ <span>/ mois</span></div>
+                <div class="pricing-desc">Avec l'assistante IA intégrée</div>
+                <ul class="pricing-features">
+                    <li><span class="pf-check">✓</span> Tout Presta+ inclus</li>
+                    <li><span class="pf-check">✓</span> Chatbot IA Leïa</li>
+                    <li><span class="pf-check">✓</span> Widget intégrable sur votre site</li>
+                    <li><span class="pf-check">✓</span> Qualification leads automatique</li>
+                    <li><span class="pf-check">✓</span> Analytics conversations</li>
+                </ul>
+                <a href="{{ .Site.Params.appURL }}/register" class="btn btn-accent">Commencer</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+{{/* ===== SECURITY ===== */}}
+<section class="security">
+    <div class="container">
+        <div class="security-inner reveal">
+            <div class="security-icon">🛡️</div>
+            <div class="security-content">
+                <h3>Sécurité &amp; conformité au cœur du produit</h3>
+                <p>Vos données sont chiffrées, hébergées en France et conformes au RGPD. Authentification JWT sécurisée, protection anti-injection, audit OWASP régulier.</p>
+                <div class="security-badges">
+                    <div class="security-badge"><span class="sb-icon">🔐</span> JWT RS256</div>
+                    <div class="security-badge"><span class="sb-icon">🇫🇷</span> Hébergement FR</div>
+                    <div class="security-badge"><span class="sb-icon">📋</span> RGPD</div>
+                    <div class="security-badge"><span class="sb-icon">🔍</span> Audit OWASP</div>
+                    <div class="security-badge"><span class="sb-icon">🛡️</span> Anti prompt-injection</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{{/* ===== CTA FINAL ===== */}}
+<section class="cta">
+    <div class="container cta-content">
+        <div class="section-label">Prêt à simplifier vos événements ?</div>
+        <h2 class="section-title">Rejoignez BelEvent<br>et gagnez du temps</h2>
+        <p class="section-subtitle">Essai gratuit de 14 jours. Sans carte bancaire. Configuration en moins de 10 minutes.</p>
+        <div class="cta-actions">
+            <a href="{{ .Site.Params.appURL }}/register" class="btn btn-navy btn-lg">Créer mon compte gratuitement</a>
+            <a href="#" class="btn btn-lg">Demander une démo</a>
+        </div>
+    </div>
+</section>
+
+{{ end }}

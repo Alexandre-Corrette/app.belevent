@@ -1,0 +1,49 @@
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    {{ $logoWhite := resources.Get "images/logo-white.png" }}
+                    {{ if $logoWhite }}
+                        <img src="{{ $logoWhite.RelPermalink }}" alt="{{ .Site.Title }}" height="40">
+                    {{ else }}
+                        <span class="footer-logo-text">BelEvent</span>
+                    {{ end }}
+                </div>
+                <p>La plateforme SaaS qui simplifie la gestion événementielle pour les professionnels et leurs clients.</p>
+            </div>
+            <div class="footer-col">
+                <h5>Produit</h5>
+                <ul>
+                    {{ range .Site.Menus.footer_produit }}
+                    <li><a href="{{ .URL }}">{{ .Name }}</a></li>
+                    {{ end }}
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5>Ressources</h5>
+                <ul>
+                    {{ range .Site.Menus.footer_ressources }}
+                    <li><a href="{{ .URL }}">{{ .Name }}</a></li>
+                    {{ end }}
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5>Entreprise</h5>
+                <ul>
+                    {{ range .Site.Menus.footer_entreprise }}
+                    <li><a href="{{ .URL }}">{{ .Name }}</a></li>
+                    {{ end }}
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>&copy; {{ now.Year }} BelEvent. Tous droits réservés.</span>
+            <div class="footer-bottom-links">
+                {{ range .Site.Menus.footer_legal }}
+                <a href="{{ .URL }}">{{ .Name }}</a>
+                {{ end }}
+            </div>
+        </div>
+    </div>
+</footer>

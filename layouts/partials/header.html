@@ -1,0 +1,22 @@
+<nav class="nav" id="nav">
+    <div class="container nav-inner">
+        <a href="/" class="nav-logo">
+            {{ $logo := resources.Get "images/logo-transparent.png" }}
+            {{ if $logo }}
+                <img src="{{ $logo.RelPermalink }}" alt="{{ .Site.Title }}" height="44">
+            {{ else }}
+                <span class="nav-logo-text">BelEvent</span>
+            {{ end }}
+        </a>
+        <ul class="nav-links" id="navLinks">
+            {{ range .Site.Menus.main }}
+            <li><a href="{{ .URL }}">{{ .Name }}</a></li>
+            {{ end }}
+            <li><a href="{{ .Site.Params.appURL }}/login" class="btn">Se connecter</a></li>
+            <li><a href="{{ .Site.Params.appURL }}/register" class="btn btn-navy">Essai gratuit</a></li>
+        </ul>
+        <button class="nav-mobile-toggle" id="navToggle" aria-label="Menu de navigation">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</nav>
